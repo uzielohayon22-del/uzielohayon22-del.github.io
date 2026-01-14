@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./assets/logo.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title>Assignment</title>
+</head>
+<body id="body">
+    <nav>
+        <div>
+            <img src="assets/logo3.png" alt="Logo" class="navlogo">
+        </div>
+    </nav>
+    <div class="intro-section">
+        <h1>we are both obsolete</h1>
+        <canvas id="snakeCanvas">
+        </canvas>
+    </div>
+    <!-- <br> -->
+        <div class="exhibition-info-section">
+        <div class="poster-section">
+            <img src="assets/poster.png">
+        </div>
+        <div class="exhibition-info">
+            <h2>Exhibition Info</h2>
+            <div id='info-div-1' class="info-div">
+                <img class="info-div-img" src="./assets/bin4.svg">
+                <p style="text-align: left;"> <b>we are both obsolete</b> reflects on the shared obsolescence of technology and the human condition in the digital age. </p>
+
+            </div>
+            <div id='info-div-2' class="info-div">
+                <img class="info-div-img"src="./assets/complogo.svg">
+                <p style="text-align: right;"> The works on show span generative video, modified interfaces, sculptural assemblage, and algorithmic sound. </p>
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+    <div class="info-div-object">
+        <p>Please <span class="object-highlight">&lt;explore the systems&gt;</span>  that make both machines and people disposable: planned obsolescence, algorithmic burnout, fractured attention, and the quiet violence of constant upgrades. Visitors are invited to reflect on a culture where relevance is engineered to expire by design, not by necessity.
+    </div>
+
+    <div class="object-info">
+
+
+        <picture class="object-map">
+            <source media="(max-width: 600px)" srcset="./assets/mapmobile.svg">
+            <source media="(max-width: 1024px)" srcset="./assets/mapmobile.svg">
+            <img src="./assets/objectmap.svg" alt="Responsive image">
+        </picture>
+        
+        <div class="object-info-boxes">
+
+            
+            <div id="1" onclick="showInformation(this)" class="object-info-box">
+
+                <div class="object-details-container active">  
+                    <div class="object-details">
+                        <h3>Recycle Bin</h3>
+                        <p>Sculpture, Cast Concrete</p>
+                    </div>
+                    <img class="object-image" src="./assets/bin4.svg" alt="Recycle Bin">
+                </div>
+
+ 
+
+            </div>
+
+            <div id="2" onclick="showInformation(this)" class="object-info-box">
+
+                <div class="object-details-container">
+                    <div class="object-details">
+                        <h3>Advertise Here</h3>
+                        <p>Light Sculpture</p>
+                    </div>
+                    <img class="object-image" src="./assets/advertise.png" alt="Advertise Here">
+                </div>
+
+ 
+            </div>
+
+            <div id="4" onclick="showInformation(this)" class="object-info-box">
+
+                <div class="object-details-container active">  
+                    <div class="object-details">
+                        <h3>Ethernet Cable Fence</h3>
+                    </div>
+                    <img class="object-image" src="./assets/ethernet.png" alt="Ethernet Cable Fence">
+                </div>
+ 
+
+            </div>
+
+            <div id="5" onclick="showInformation(this)" class="object-info-box">
+
+                <div class="object-details-container active">  
+                    <div class="object-details">
+                        <h3>Bryce 3D Weave</h3>
+                        <p>3D Software, Industrial loom</p>
+                    </div>
+                    <img class="object-image" src="./assets/Bryce.png" alt="Bryce 3D Weave">
+                </div>
+
+ 
+            </div>
+
+
+        
+            <div id="7" onclick="showInformation(this)" class="object-info-box">
+
+                <div class="object-details-container active">  
+                    <div class="object-details">
+                        <h3>sudo kill</h3>
+                        <p>LCD Screens, Computer towers</p>
+                    </div>
+                    <img class="object-image" src="./assets/sudo.png" alt="sudo kill">
+                </div>
+
+ 
+            </div>
+            <div id="8" onclick="showInformation(this)" class="object-info-box">
+
+                <div class="object-details-container active">  
+                    <div class="object-details">
+                        <h3>Activity Monitor</h3>
+                        <p>CRT Monitor, Python script</p>
+                    </div>
+                    <img class="object-image" src="./assets/complogo.svg" alt="Activity Monitor">
+                </div>
+
+ 
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <div class="exhibition-details">
+        <div class="exhibition-logos">
+            <img src="assets/logo3.png" alt="Logo" id="logo">
+            <!-- <br> -->
+            <img src="assets/doclogo.svg" alt="doclogo" id="doclogo">
+        </div>
+            <!-- <img src="assets/logo3.png" alt="Logo" class="logo">
+            <img src="assets/doclogo.svg" alt="doclogo" class="doclogo"> -->
+ 
+
+        <div class="exhibition-details-content">
+            <div class="mini-info-div">
+                <h3>Dates: </h3>
+                <p>04/02/2026 - 03/03/2026</p>
+            </div>
+            <div class="mini-info-div">
+                <h3>Location:</h3>
+                <p>Malta Society of Arts, Valletta</p>
+            </div>
+        
+    </div>
+
+
+    </div>
+</body>
+<script src="js/app.js"></script>
+<script src="js/functions.js"></script>
+</html>
